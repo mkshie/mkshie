@@ -82,6 +82,14 @@ I'm interested in ...
 | 2026.12 | SQL 개발자 (SQLD) | 한국데이터산업진흥원 |
 | 2022.09 - 2023.08 | UMC | 대학생 IT 연합 동아리. 조 운영이 흔들릴 때 주말 스터디를 제안·운영해 학기 과제 완수 |
 
+## 🧩 Problem Solving
+
+<p>
+  <a href="https://solved.ac/mkshie">
+    <img src="https://mazassumnida.wtf/api/v2/generate_badge?handle=mkshie" alt="solved.ac 프로필">
+  </a>
+</p>
+
 ## 🛠 Tech Stacks
 
 ###### Languages
